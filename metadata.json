@@ -1,0 +1,6 @@
+{
+  "name": "IDR to USD Spectrum — MP4 Exporter",
+  "description": "Audio spectrum visualizer bergaya kurs USD/IDR dengan ekspor video MP4 langsung tanpa cacat dan file HTML mandiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
